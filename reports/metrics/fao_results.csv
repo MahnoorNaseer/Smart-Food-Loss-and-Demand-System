@@ -1,0 +1,15 @@
+model,log_target,split,MAE,RMSE,R2
+Median baseline,False,random,3.285,7.0,-0.11
+Median baseline,False,by source,3.757,7.11,-0.145
+Linear Regression,False,random,2.388,4.646,0.511
+Linear Regression,False,by source,8.681,10.515,-1.505
+Linear Regression,True,random,2.192,4.902,0.456
+Linear Regression,True,by source,6.008,9.253,-0.939
+Decision Tree,False,random,1.731,4.178,0.605
+Decision Tree,False,by source,8.648,11.643,-2.071
+Decision Tree,True,random,1.655,4.157,0.609
+Decision Tree,True,by source,6.083,8.8,-0.754
+Random Forest,False,random,1.676,3.889,0.657
+Random Forest,False,by source,6.985,8.725,-0.725
+Random Forest,True,random,1.637,4.152,0.61
+Random Forest,True,by source,4.813,7.133,-0.153

@@ -1,0 +1,10 @@
+model,log_target,MAE,RMSE,R2
+Median baseline,False,201.653,396.361,-0.114
+Linear Regression,False,146.301,259.42,0.523
+Linear Regression,True,109.105,218.01,0.663
+Decision Tree,False,111.092,242.104,0.584
+Decision Tree,True,107.433,237.746,0.599
+Random Forest,False,109.714,229.599,0.626
+Random Forest,True,108.105,241.204,0.587
+Gradient Boosting,False,88.838,178.341,0.774
+Gradient Boosting,True,86.872,185.072,0.757

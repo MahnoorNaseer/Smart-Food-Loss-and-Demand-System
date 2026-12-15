@@ -1,0 +1,3 @@
+model,MAE,RMSE,R2
+Median baseline,188.909,382.825,-0.094
+Gradient Boosting,79.384,164.006,0.799

@@ -1,0 +1,25 @@
+# Virtual environments (large, recreate with requirements.txt)
+.venv/
+venv/
+env/
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Archives and temporary files
+*.zip
+*.rar
+*.log
+~$*
